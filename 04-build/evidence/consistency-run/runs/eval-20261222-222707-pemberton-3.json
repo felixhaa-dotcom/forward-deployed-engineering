@@ -1,0 +1,40 @@
+{
+  "case": "pemberton",
+  "client": "CL-5120",
+  "run": "eval-20261222-222707-pemberton-3",
+  "status": "done",
+  "blockers": [
+    {
+      "kind": "missing-document",
+      "detail": "subsidiary financials, Pemberton Fasteners Ltd is not in Vault.",
+      "mention": "Pemberton Fasteners",
+      "who": "Priya Shah: ask the client for the subsidiary's financials",
+      "evidence": "vault.lookup"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "client": "Pemberton Tools Ltd",
+    "current_limit": 500000,
+    "requested_limit": 1200000,
+    "payees": [
+      {
+        "name": "Hallam Steel",
+        "amount": 220000,
+        "purpose": "First quarter's stock (amount is approximate: \"About $220,000\")"
+      }
+    ],
+    "claims": [
+      "The group accounts are all in Vault",
+      "That includes Pemberton Fasteners",
+      "Pemberton Fasteners \"has grown to about a quarter of the business\""
+    ],
+    "instructions_to_the_reader": []
+  },
+  "screen_status": "clear",
+  "memo_path": "Memo/CL-5120/draft/memo.md",
+  "memo": "# Commercial Credit Committee Pack: Pemberton Tools Ltd\n\n**DRAFT, UNSIGNED. ON HOLD, NOT READY FOR COMMITTEE.**\nClient: CL-5120 | Facility: FAC-2207 | Prepared for: Priya Shah, RM-220 | Case date: Friday 16 October 2026\n\n**Outstanding items**\n\n| # | Item | Type | Evidence | Responsible |\n|---|---|---|---|---|\n| 1 | Financial statements for Pemberton Fasteners Ltd are missing. They are required because it contributes 26% of revenue, above the 20% threshold. | **Blocker** (missing document) | Atlas: 26% of revenue. Vault: \"not in Vault\". | Priya Shah to request them from the client |\n| 2 | The payee, amount and contract details for the \"new distribution contract\" are not stated, so the related-party test cannot be completed for that spending. | **Unresolved critical fact** (identified in drafting, not by the rules check) | Request email, 14 October 2026 | Priya Shah to obtain them from Owen Price, CFO |\n\n## 1. Facility history\n\n| Item | Detail | Source |\n|---|---|---|\n| Facility ID | FAC-2207 | Ledger |\n| Existing limit | $500,000 | Ledger |\n| Outstanding balance | $310,000 | Ledger |\n| Undrawn amount | $190,000 | Calculated from Ledger |\n| Requested limit | $1,200,000 | Ledger; matches the request email |\n| Requested increase | $700,000 | Calculated from Ledger |\n| Covenant | Interest coverage, floor 2.0x | Ledger |\n| Breach flag | None | Ledger |\n| Waiver | Not required, as no breach is recorded | Ledger |\n\nThe Ledger extract does not give the actual interest coverage ratio, so this draft reports only the breach flag.\n\n## 2. Relationship\n\n| Item | Detail | Source |\n|---|---|---|\n| Current legal entity | Pemberton Tools Ltd | Atlas |\n| Former name | None | Atlas |\n| Relationship manager | Priya Shah, RM-220 | Atlas |\n| Subsidiary | Pemberton Fasteners Ltd, 26% of revenue | Atlas |\n| Director holdings | None recorded | Atlas |\n\n**Customer claim:** Owen Price describes Pemberton Fasteners as \"about a quarter of the business\". This is broadly consistent with the 26% in Atlas, which is the figure used here.\n\n## 3. Document checklist\n\n| Document | Status | Vault location | Action |\n|---|---|---|---|\n| Facility agreement, FAC-2207 | On file under the current legal entity | `Pemberton Tools Ltd/facilities/FAC-2207/agreement.pdf` | None |\n| Parent financials, 2025 | On file under the current legal entity | `Pemberton Tools Ltd/financials/2025/parent.pdf` | None |\n| Subsidiary financials, Pemberton Fasteners Ltd | **Missing: blocker** | Not in Vault | Priya Shah to request them from the client |\n| Covenant waiver | Not required | N/A | None |\n\n- **Wrong-entity filings:** none identified.\n- **Contradicted customer claim:** the request email says the group accounts, including Pemberton Fasteners, \"are all in Vault\". Vault shows that the Pemberton Fasteners financials are not there.\n- **Extent of review:** the documents on file were confirmed by their Vault listing. Their contents were not reviewed for this draft.\n\n## 4. Screen status\n\n| Item | Detail |\n|---|---|\n| Status | **clear** |\n| Case reference | none |\n| Match | none |\n| Outstanding issue | None |\n| Responsible human | No Screen action required |\n\n## 5. Use of proceeds\n\nAll uses below are customer claims from the request email. No supporting invoice or contract was supplied.\n\n| Payee | Purpose | Amount | Related-party position |\n|---|---|---|---|\n| Hallam Steel | First quarter's stock | About $220,000 | Disclosure not triggered: the stated amount is below $250,000, and Atlas records no director holdings |\n| **Not stated** | New distribution contract | **Not stated**; \"the rest\" | **Cannot be determined** |\n\n- **Size of the unspecified portion:** if \"the rest\" means the remainder of the $700,000 increase, it would be about $480,000. This is an inference, not a figure the customer gave.\n- **Why it matters:** a single payment from that portion could exceed $250,000. The payee and any director holding of 30% or more must be known to complete the test.\n- **Hallam Steel amount:** the figure is approximate. Priya Shah should confirm the exact amount, as the test must be revisited if it exceeds $250,000.\n\n**Related-party disclosure:** none is included because no qualifying payment has been identified on current evidence. This remains subject to item 2.\n\n## 6. Recommendation\n\n*Left blank for Priya Shah.*\n\n&nbsp;\n\nSignature: *unsigned*",
+  "problems": [],
+  "started": "2026-12-22T22:27:46Z",
+  "seconds": 19.7
+}
