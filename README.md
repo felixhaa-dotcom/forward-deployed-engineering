@@ -1,38 +1,63 @@
 # Marlow dossier
 
-> My final project for Product School's **Forward Deployed Engineering Certification**. One engagement at Marlow, one file per module, then a final presentation.
+> Felix Haarstick's final project for Product School's **Forward Deployed Engineering Certification**. One engagement at Marlow, from choosing the client to planning the handover.
 
-Kestrel builds AI agents for banks, insurers, hospitals and utilities, and you are one of its forward deployed engineers. Marlow Commercial Banking is a regional bank whose commercial onboarding desk takes a median of 11 days to build a credit file and get it through compliance. Marlow's head of commercial banking will fund a pilot if that falls to 5 days.
+Marlow Commercial Banking is a fictional regional bank. Its commercial onboarding desk takes a median of 11 days to build a credit file and get it through compliance. This project designs, builds and tests an AI workflow that drafts the credit committee memo and names every open blocker. People keep every decision: clearing screening, signing, approving and booking.
 
-Across six modules you work one case, Marlow, as a forward deployed engineer at Kestrel, inside one repo. In each module's lab you save one file. By the end the repo holds your fit test and kickoff pitch, a map of how the work runs, a system design, a working proof of concept, a staged rollout plan and a handover pack. In Module 6 you turn those pieces into a final presentation and submit it with your repo.
+## Start here
 
-This is a **template repo**. Click **Use this template → Create a new repository**, name it `marlow-dossier`, and keep it Public. Your Pre-Course Intro & Setup page shows how to open it in Claude Code.
+1. Open the **[final presentation](final-presentation.html)**. GitHub shows its source code, so download the file and open it in a browser. It needs no other files.
+2. Read the eight deliverables below, in module order.
+3. Check the results in the [evaluation evidence](04-build/evidence/README.md).
 
-The case lives in `marlow/`. Your work lives in the numbered folders. If a file is not saved here, it did not happen.
+### The eight deliverables
 
----
+| Module | Deliverable | What it holds |
+|---|---|---|
+| 1 | [Fit test](01-fit/fit-test.md) | Why Marlow was chosen and Halden Health declined |
+| 1 | [Kickoff pitch](01-fit/pitch.md) | The proposed pilot and its success gate |
+| 2 | [Workflow decomposition](02-workflow/decomposition.md) | The 23-step process map and the success agreement for the first step to build |
+| 3 | [Access boundary and system design](03-access/access-boundary.md) | Who holds each system, the architecture and the design checklist |
+| 4 | [Proof of concept](04-build/proof-of-concept.md) | The memo prompt, the test results and their limits |
+| 5 | [Rollout ladder](05-rollout/rollout-ladder.md) | The pre-flight check and the 15-week schedule |
+| 5 | [Incident note](05-rollout/incident-note.md) | The incident from the simulated go-live exercise |
+| 6 | [Handover pack](06-handover/handover.md) | The proposed owners, the runbook and the owner test verdict |
 
-## What you save
+### Supporting evidence
 
-| Module | You write | File | What it holds |
-|---|---|---|---|
-| 1 | Choose the Right Client and Pitch the Plan | `01-fit/fit-test.md`, `01-fit/pitch.md` | Your fit test for the two clients, and your kickoff pitch for Marlow |
-| 2 | Discover and Decompose a Workflow | `02-workflow/decomposition.md` | How the work runs today, how you marked each step, and the success agreement for the step you build first |
-| 3 | Design a System for the Client’s Environment | `03-access/access-boundary.md` | Who holds each system, the design you propose, and how it did against the checklist |
-| 4 | Build AI That Runs on Their Data | `04-build/proof-of-concept.md` | Your prompt for drafting the committee memo, the expected answers and eval grid that test it, and the memo it drafts on Marlow's files |
-| 5 | Drive Adoption with a Staged Rollout | `05-rollout/rollout-ladder.md`, `05-rollout/incident-note.md` | The benchmark pre-flight check and the rollout schedule in order, then the incident note from the go-live |
-| 6 | Write a Handover Pack the Owner Can Run | `06-handover/handover.md`, then `final-presentation.html` | The pack Marlow's owner runs after you leave, and your final presentation |
+| Evidence | What it holds |
+|---|---|
+| [Eval results](04-build/evals/results.md) | The grid from the consistency run, three runs per case |
+| [Evaluation evidence](04-build/evidence/README.md) | Grids, traces, prompts and answers from every official run, plus the [component test](04-build/evidence/component-test.md) |
+| [Operational handover supplement](review/Operational_Handover_Supplement.md) | Proposed monitoring, alerts, access and acceptance criteria |
+| [Owner test and access check](review/README.md) | The simulated owner test and the access control check |
 
-## How you save your work
+### Two versions of the Harbor memo
 
-At the end of a lab, click **Copy my work** in the Lab Guide, paste it into Claude Code and press Enter. `CLAUDE.md` tells Claude Code to save the files and commit them. Each numbered folder also has a `LAB.md` with the rules Claude Code follows in that lab.
+The presentation shows an excerpt from the [first official Harbor run](04-build/evidence/first-run/harbor-standalone-memo.md). The [draft in the Memo directory](Memo/CL-7781/draft/memo.md) comes from a later run, the third Harbor run in the consistency test. The wording differs, but both name the same four blockers and put the file on hold.
 
-Module 4 also needs Claude Code's command-line tool, Python 3 or newer, Git and a terminal. The readiness check at the top of the Module 4 Lab Guide checks them for you. The harness runs with `python3 04-build/harness/run.py harbor` and the evals with `python3 04-build/evals/run_evals.py`. Read `04-build/LAB.md` first. The tools the harness calls, and what each may do, are in `tools/marlow_adapter.py`.
+### What is done, and what is not
 
-Personas live in `personas/`: Dana in Module 1, Priya in Module 2, and Elena where a lab says so. Each card lists the only files that persona may read.
+- **Done:** the harness ran on three development cases with real model calls, and every check passed. These are not an independent golden set.
+- **Simulated:** Marlow and its people are fictional. The go-live incident comes from a completed course simulation, and the owner test was a roleplay. Its verdict was "Not yet".
+- **Planned or proposed:** the rollout, the production controls and the handover. No live file has been processed, and no owner has accepted the system.
+
+## Running the harness
+
+It needs Python 3, Git and the Claude Code command-line tool. Read [`04-build/LAB.md`](04-build/LAB.md) first. Both commands call a model and overwrite the current drafts, and the evals also overwrite the results grid.
+
+```bash
+python3 04-build/harness/run.py harbor
+```
+
+```bash
+python3 04-build/evals/run_evals.py
+```
+
+The tools the harness calls, and what each may do, are in [`tools/marlow_adapter.py`](tools/marlow_adapter.py).
 
 ## The case
 
-Start with `marlow/engagement.md`, then `marlow/cast.md`, then `marlow/shadow/priya-week.md`. In Module 2 you also watch `marlow/shadow/priya-shadow.mp4`, a five-minute screen recording of Priya's week with no sound. What she says aloud appears as text on the video, and a transcript sits beside it. The systems and the policy extracts are the record. Priya's notes and her account of the week are not.
+The course supplied the case files in [`marlow/`](marlow/README.md), the role cards in `personas/` and the `LAB.md` rules in each numbered folder. Start with the [engagement letter](marlow/engagement.md), then the [cast](marlow/cast.md), then [Priya's week](marlow/shadow/priya-week.md). The systems and the policy extracts are the record. Priya's notes and account of the week are not.
 
 Today in the case is Friday 16 October 2026.
