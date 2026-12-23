@@ -9,6 +9,7 @@ Supporting evidence for Module 6 and for slide 7 of the final presentation. The 
 | `Initial_Pack_for_Independent_Test.md` | The complete initial pack, as intended. The owner did not see its ending. |
 | `Independent_Owner_Test_Response.md` | The owner's response to the truncated prompt. Verdict: not yet. |
 | `Revised_One_Page_Owner_Pack.md` | The pack as revised after the test. It has not been retested. |
+| `Operational_Handover_Supplement.md` | Proposed operating reference cited by the handover and slide 16. Thresholds are proposals, not approved by Marlow. |
 | `Access_Control_Check.md` | Which access controls the course harness enforces, checked without model calls. |
 
 ## What the truncation removed
