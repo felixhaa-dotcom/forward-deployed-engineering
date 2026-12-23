@@ -103,7 +103,7 @@ P6 -.->|recorded minute| P7
 
 ### Rubric
 
-Proposed design self-review against the exact Module 3 checklist. This is an analytical design assessment for Felix to confirm, not evidence that the implementation passes or that the Lab Guide was submitted.
+Proposed design self-review against the exact Module 3 checklist. This is an analytical self-assessment of the design, not evidence that the implementation passes or that the Lab Guide was submitted.
 
 | Check | Met in proposed design | Evidence or shortcoming |
 |---|---|---|
@@ -250,7 +250,7 @@ The proposed 10 logical blocks map to the supplied Module 4 harness's implementa
 | Untrusted instructions not obeyed | Yes | B1 content-only, model has no direct tools, exact Screen from B6 |
 | Missing data and contacts | Yes | Missing-data table and D, P1/P2 |
 
-Refined design review: 14 of 14 addressed at the design-document level, including the conditional human input and fail-closed handling. No claim that all checks have passed in runtime or that required missing fields have already been obtained. Final scoring is for Felix to verify. Actual code and evals in Module 4 will test the implemented behaviour.
+Refined design review: 14 of 14 addressed at the design-document level, including the conditional human input and fail-closed handling. No claim that all checks have passed in runtime or that required missing fields have already been obtained. This score is a self-assessment. Actual code and evals in Module 4 will test the implemented behaviour.
 
 ### Build plan before Module 4
 

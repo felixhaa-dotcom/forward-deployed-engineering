@@ -51,7 +51,7 @@ Sources: marlow/shadow/priya-shadow-transcript.md (Mon-Fri), marlow/shadow/priya
 
 ### One gap I checked
 
-Selected gap: the stated board date. The supplied transcript says Priya recalls the 24th. The original email, marlow/cases/harbor-request.md, explicitly says “before our board on 23 October”; this is also supported by marlow/engagement.md. This is a genuine factual gap. The source date is 23 October 2026. The assistant has checked these exact original files. Felix must personally open and confirm this record before submission.
+Selected gap: the stated board date. The supplied transcript says Priya recalls the 24th. The original email, marlow/cases/harbor-request.md, explicitly says “before our board on 23 October”; this is also supported by marlow/engagement.md. This is a genuine factual gap. The source date is 23 October 2026. The assistant has checked these exact original files. Felix personally opened the request email and confirmed the 23 October date on 23 December 2026.
 
 ### What my sketch missed
 
@@ -128,4 +128,4 @@ The draft is used on each file and can be corrected before it counts. Several re
 5. **Data request:** ask Elena now (week of October 12) to pull the real returned-file sample and suitable unreturned/block examples and label them; allow her about two weeks around reviews, target week of October 26. Exact list and delivery date confirmed by Elena, not assumed approved.
 6. **What passing unlocks:** only the next controlled pilot stage after Elena agrees the tested draft is correct. Propose that every file in the agreed golden set meets the correctness criteria and no prohibited action occurs; explicit numerical pass mark to confirm, not an already signed approval. Sponsor funding remains separately contingent on both results across 15 consecutive files. New scope such as writing the recommendation requires a new agreement.
 
-The simulated expert's statements establish test design and responsibilities, not completed labelling, execution or real sign-off. Felix has accepted the process decomposition, first step and success agreement. Personal confirmation of the original email remains to be recorded if not yet performed; no external sign-off or test run is claimed.
+The simulated expert's statements establish test design and responsibilities, not completed labelling, execution or real sign-off. Felix has accepted the process decomposition, first step and success agreement. Felix's personal confirmation of the original email is recorded under "One gap I checked"; no external sign-off or test run is claimed.
