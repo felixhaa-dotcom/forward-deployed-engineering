@@ -1,7 +1,7 @@
 # Handover pack
 
 > Module 6: Write a Handover Pack the Owner Can Run. Client: Marlow Commercial Banking.
-> Handover pack accepted by Felix for the course project. M5 results accepted by Felix; the simulated incident note is an answer-key reconstruction, not proof of actual interactive execution. M4 development tests are actual reported runs, archived on the course GitHub branch. Independent owner roleplay completed, response supplied by Felix on 23 December 2026. Owner verdict: Not yet. Two-analyst operational demonstration and actual acceptance are pending.
+> Handover pack accepted by Felix for the course project. M5 results accepted by Felix; the incident note records Felix's completed run of the simulated go-live exercise, confirmed by Felix on 23 December 2026. It is not a real bank incident. M4 development tests are actual reported runs, archived on the course GitHub branch. Independent owner roleplay completed, response supplied by Felix on 23 December 2026. Owner verdict: Not yet. Two-analyst operational demonstration and actual acceptance are pending.
 
 ## Who takes over
 
@@ -47,9 +47,9 @@ Alternatives considered:
 |---|---|---|
 | Wrong legal-entity Vault evidence | A draft references a stale/wrong folder, or mistakenly uses its contents as valid evidence | `marlow/desk-sample.md`: 9 of 30 returned files, across 9 RMs; M4 Harbor detects wrong-entity. Important and frequent; usually a case-scoped, permitted human filing correction. General guardrail remains in pack. |
 | Missing required financials | A draft lacks required subsidiary documentation, or mentions an unsupported ready status | `marlow/desk-sample.md`: 14 of 30 returned files had missing source documents; M4 Harbor and Pemberton have missing subsidiary records; separate component test showed unset rule limits missed blockers. Frequent, but typically involves one file and a known data/document owner; Priya requests it and Elena confirms. General guardrail remains. |
-| Screen feed unavailable | Multiple drafts show review without genuine Northline case numbers | `05-rollout/incident-note.md` (M5 answer-key reconstruction): timeout from 00:02, vendor v2 retired, queue affected, no alert. Higher potential systemic blast radius and more complex recovery; keep one detailed runbook. No actual recurrence rate established. |
+| Screen feed unavailable | Multiple drafts show review without genuine Northline case numbers | `05-rollout/incident-note.md` (M5 go-live simulation, completed run): timeout from 00:02, vendor v2 retired, queue affected, no alert. Higher potential systemic blast radius and more complex recovery; keep one detailed runbook. No actual recurrence rate established. |
 
-Source verification: `marlow/policy/screen-rules.md` explicitly states that a review requires Elena to clear/escalate in Northline, which is outside the pilot tools. `marlow/tools.md` limits `screen.status` to read, `vault.lookup` to a client and document type, and `memo.draft` to staging. M5 scenario answer key supplies the v2/v3 event; do not assume future vendor incidents have this same root cause or the lab adapter has production monitoring implemented.
+Source verification: `marlow/policy/screen-rules.md` explicitly states that a review requires Elena to clear/escalate in Northline, which is outside the pilot tools. `marlow/tools.md` limits `screen.status` to read, `vault.lookup` to a client and document type, and `memo.draft` to staging. The M5 go-live simulation supplies the v2/v3 event; do not assume future vendor incidents have this same root cause or the lab adapter has production monitoring implemented.
 
 ## How it held up
 
