@@ -20,7 +20,7 @@ Marlow Commercial Banking is a fictional regional bank. Its commercial onboardin
 | 3 | [Access boundary and system design](03-access/access-boundary.md) | Who holds each system, the architecture and the design checklist |
 | 4 | [Proof of concept](04-build/proof-of-concept.md) | The memo prompt, the test results and their limits |
 | 5 | [Rollout ladder](05-rollout/rollout-ladder.md) | The pre-flight check and the 15-week schedule |
-| 5 | [Incident note](05-rollout/incident-note.md) | The go-live incident, reconstructed from the course scenario |
+| 5 | [Incident note](05-rollout/incident-note.md) | The incident from the simulated go-live exercise |
 | 6 | [Handover pack](06-handover/handover.md) | The proposed owners, the runbook and the owner test verdict |
 
 ### Supporting evidence
@@ -39,7 +39,7 @@ The presentation shows an excerpt from the [first official Harbor run](04-build/
 ### What is done, and what is not
 
 - **Done:** the harness ran on three development cases with real model calls, and every check passed. These are not an independent golden set.
-- **Simulated:** Marlow and its people are fictional. The go-live incident is a reconstruction, and the owner test was a roleplay. Its verdict was "Not yet".
+- **Simulated:** Marlow and its people are fictional. The go-live incident comes from a completed course simulation, and the owner test was a roleplay. Its verdict was "Not yet".
 - **Planned or proposed:** the rollout, the production controls and the handover. No live file has been processed, and no owner has accepted the system.
 
 ## Running the harness
