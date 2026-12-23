@@ -1,5 +1,7 @@
 # Incident note: Screen did not answer on go-live day
 
+> This note documents Felix Haarstick's completed run of the Module 5 go-live simulation, a course exercise. It is not a real-world banking incident.
+
 To: Elena Voss (compliance) and Dana Ruiz (head of commercial banking)
 Cc: Priya Shah (relationship manager)
 From: the FDE on the Marlow pilot
@@ -47,7 +49,7 @@ Six files in Priya's queue were affected between 00:02 and 09:04: Albury Tooling
 
 All six drafts incorrectly displayed review without a case number. Another analyst reported the same symptom, although the full extent of the impact beyond Priya's queue has not yet been confirmed.
 
-Pemberton's 14:00 credit committee submission was at risk. No incorrect clearance or customer-facing output was reported. Following recovery, Priya confirmed that Pemberton could proceed to committee.
+Pemberton's 14:00 credit committee submission was at risk. No incorrect clearance or customer-facing output was reported. Following recovery, Priya confirmed that Pemberton could proceed to committee. See the credit policy note below.
 
 ## What we did and what happens next
 
@@ -56,6 +58,8 @@ We classified the incident as Fix today, instructed Priya not to use the affecte
 Marlow IT updated the Screen connection to v3 at 11:32. A canary test on Pemberton at 11:34 returned clear in 190 ms. All six affected files in Priya's queue were re-drafted at 11:42.
 
 At 11:47, Priya confirmed that Pemberton showed clear and would proceed to the 14:00 committee. At 11:49, Priya confirmed the re-drafted queue. Harbor and Copperline correctly retained their genuine compliance reviews, with case numbers NS-4491 and NS-5102 respectively.
+
+**Credit policy note on Pemberton:** the restored `clear` result settles its Screen status only. Priya's statements record the intention to take the file to committee. They do not establish that every credit policy requirement was met. The Module 4 draft (`Memo/CL-5120/draft/memo.md`) was on hold because the financial statements for Pemberton Fasteners Ltd were missing. That subsidiary is 26% of revenue, above the 20% threshold in credit policy rule 2. This note has no record that the statements were provided later, so that requirement must be checked before the memo goes to committee.
 
 To prevent recurrence and address any remaining impact, we propose the following actions:
 
