@@ -1,6 +1,8 @@
 # Module 6: independent owner roleplay response
 
-Source: Felix's supplied Claude Code output, 23 December 2026. Claude reported delegating to a new agent without chat history. This was an independent simulated owner response, not an actual Marlow employee's approval or proof of a real two-analyst walkthrough. The initial pack and prompt are preserved beside this file. Formatting normalized from pasted text; wording retained below.
+Source: Felix's supplied Claude Code output, 23 December 2026. Claude reported delegating to a new agent without chat history. This was an independent simulated owner response, not an actual Marlow employee's approval or proof of a real two-analyst walkthrough. Formatting normalized from pasted text; wording retained below.
+
+Prompt tested: the owner received a truncated prompt that ended at "Actual on-call and Kestrel". It is preserved in `review/Tested_Owner_Prompt_Truncated.txt`. The complete intended prompt, `review/Marlow_Owner_Test_Prompt.txt`, was not tested. See `review/README.md` for what was cut.
 
 > This chat isn't fresh, since I've worked in your Module 4 files here. I'm handing the task to a new agent with no history, so the owner's response is independent.
 

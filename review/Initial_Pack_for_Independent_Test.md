@@ -1,5 +1,7 @@
 # Marlow committee pack: one-page owner guide (initial version)
 
+> Complete intended version. The owner test used a truncated copy that ended at "Actual on-call and Kestrel": see `review/Tested_Owner_Prompt_Truncated.txt`.
+
 ## Who does what
 
 **Sam Okonkwo, technical/operations owner:** takes first call, inspects trace and source-system connection health, owns incidents, arranges authorized IT fixes, checks regression results and records resolution. Marlow IT executes technical changes to vendor connections; named engineer, on-call contact and Sam's actual technical access must be confirmed before handover. No owner may grant themselves access. **Priya Shah, domain champion (proposed):** coaches users, reviews draft evidence, identifies overrides, follows up on missing or misplaced documents, and signs the memo herself. She is not the accountable system owner. **Elena Voss:** decides screening clearance/escalation and policy correctness. **Dana Ruiz:** sponsor; decides funding/widening. **Ruth Pell:** files the committee minute; Sam's team books only after it exists.
